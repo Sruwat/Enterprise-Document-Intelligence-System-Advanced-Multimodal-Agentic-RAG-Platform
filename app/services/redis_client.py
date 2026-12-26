@@ -58,7 +58,7 @@ class RedisService:
         payload = json.dumps(value, default=str)
         try:
             if ttl_seconds:
-                client.setex(key, ttl_seconds, payload)
+                client.set(key, payload, ex=ttl_seconds)
             else:
                 client.set(key, payload)
         except Exception:

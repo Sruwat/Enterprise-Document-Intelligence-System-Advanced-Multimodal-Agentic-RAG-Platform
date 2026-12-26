@@ -42,11 +42,26 @@ The repository contains a factual audit and proposal evidence pack under [`propo
 
 Latest verified local evidence includes:
 
-- Backend: `167 passed, 6 warnings` with the repository virtual environment
+- Backend: `167 passed` with the repository virtual environment
 - Frontend: production build passes; desktop/mobile Playwright coverage passes (`9 passed, 1 skipped`)
 - Long document parser benchmark: 200 synthetic pages, 270 chunks; OCR and live vector timings were not included
 
 Still required before a broad production launch: live Postgres/Redis/Qdrant/worker smoke, scanned-document corpus validation, sustained concurrency benchmarks, backup/restore drill, SSO/SAML if required, cloud deployment proof and an external/customer security review.
+
+## Community and project status
+
+This repository is published under the Apache-2.0 license. See [`LICENSE`](LICENSE) for the complete terms.
+
+- [Contributing](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Support](SUPPORT.md)
+- [Roadmap](ROADMAP.md)
+- [Repository audit](REPOSITORY_AUDIT.md)
+- [Test report](TEST_REPORT.md)
+- [Deployment guide](DEPLOYMENT_GUIDE.md)
+
+The recommended first public release is `0.1.0-alpha`, subject to dependency remediation and clean CI.
 
 ## Optional quality upgrades
 

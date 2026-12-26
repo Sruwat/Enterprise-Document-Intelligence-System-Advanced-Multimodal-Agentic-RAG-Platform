@@ -1,0 +1,41 @@
+name: Bug report
+description: Report a reproducible problem in Aiwana.
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please remove secrets and private document content before submitting."
+  - type: input
+    id: version
+    attributes:
+      label: Commit or version
+      placeholder: "e.g. e14fc28 or 0.1.0-alpha"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Include the smallest synthetic input that reproduces the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior and sanitized logs
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "OS, Python, Node, Docker, database/vector profile"
+    validations:
+      required: true

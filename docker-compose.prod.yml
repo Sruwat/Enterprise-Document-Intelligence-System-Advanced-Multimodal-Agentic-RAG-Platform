@@ -63,7 +63,7 @@ services:
       REQUIRE_AUTH: "true"
       ENABLE_LOCAL_USER_FALLBACK: "false"
       DATABASE_BACKEND: postgres
-      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-aiwana}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-aiwana}
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-aiwana}:${POSTGRES_PASSWORD:?POSTGRES_PASSWORD is required}@postgres:5432/${POSTGRES_DB:-aiwana}
       ENABLE_REDIS: "true"
       REDIS_URL: redis://redis:6379/0
       RATE_LIMIT_BACKEND: redis
@@ -98,7 +98,7 @@ services:
     environment:
       APP_ENV: production
       DATABASE_BACKEND: postgres
-      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-aiwana}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-aiwana}
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-aiwana}:${POSTGRES_PASSWORD:?POSTGRES_PASSWORD is required}@postgres:5432/${POSTGRES_DB:-aiwana}
       ENABLE_REDIS: "true"
       ENABLE_QUEUE_INGESTION: "true"
       REDIS_URL: redis://redis:6379/0

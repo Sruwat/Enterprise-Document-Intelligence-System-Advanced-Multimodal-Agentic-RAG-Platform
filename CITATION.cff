@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Aiwana Enterprise Document Intelligence Platform"
+message: "If you use Aiwana in research or software, please cite this repository."
+type: software
+authors:
+  - name: "Aiwana contributors"
+repository-code: "https://github.com/Sruwat/Enterprise-Document-Intelligence-System-Advanced-Multimodal-Agentic-RAG-Platform"
+abstract: "An enterprise document intelligence workspace with agentic retrieval, multimodal ingestion, citations, governance and Captive Data controls."
+keywords:
+  - document-intelligence
+  - agentic-rag
+  - multimodal-rag
+  - retrieval-augmented-generation
+  - qdrant
+  - fastapi
+  - nextjs
+license: "Apache-2.0"
